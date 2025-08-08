@@ -1,0 +1,4 @@
+Welcome to the pumbba-ev-drive-systems wiki!
+PUMBBA(https://www.pumbaaev.com/) is a leading provider of high-efficiency Electric vehicles drive system. We design and manufacture permanent magnet synchronous motors(PMSM) https://www.pumbaaev.com/categories/ev-motor, electric vehicle motor controllers(MCU), controllers for electric vehicles(VCU), and electric vehicle power supply systems(DCDC, DCAC,OBC, PDU), tailored for a wide array of commercial electric vehicles. Creating an integrated solution for electric vehicle drive platforms that meet various usage needs.
+
+We offer off-the-shelf products that meet industry standards and can also provide customised solutions. Our strength is our flexibility and ability to adapt, ensuring that each customer receives a product that perfectly aligns with their unique requirements.
